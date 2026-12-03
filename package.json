@@ -1,0 +1,12 @@
+{
+  "name": "js13k-game",
+  "version": "1.0.0",
+  "description": "VOID RUNNER - a 13KB procedural shooter",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "terser": "^5.51.4"
+  }
+}
